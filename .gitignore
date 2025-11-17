@@ -1,0 +1,28 @@
+# Python cache
+*.pyc
+__pycache__/
+
+# Build files
+*.so
+*.dll
+*.dylib
+build/
+dist/
+
+# IsaacGym bindings (VERY large, auto-generated)
+isaacgym/python/isaacgym/_bindings/
+
+# RL training logs
+runs/
+wandb/
+logs/
+output/
+checkpoints/
+weights/
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
